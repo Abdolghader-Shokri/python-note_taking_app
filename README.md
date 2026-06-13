@@ -58,8 +58,8 @@ note_taking_app/
 Clone the repository:
 
 ```
-git clone https://github.com/your-username/note-taking-app.git
-cd note-taking-app
+git clone https://github.com/Abdolghader-Shokri/python-note_taking_app.git
+cd python-note_taking_app
 ```
 
 Create and activate a virtual environment (optional but recommended):
